@@ -123,3 +123,16 @@ This project uses the SMS Spam Collection dataset from the UCI Machine Learning 
 **Source:** https://doi.org/10.24432/C5CC84
 
 **License:** Creative Commons Attribution 4.0 International (CC BY 4.0).
+
+---
+
+## 📸 Application Preview
+
+Here is a preview of the SpamShield application:
+
+![SpamShield Application Screenshot](Screenshots/spamshield-demo.png)
+## 🌐 Live Demo
+
+Try the application here:
+
+[Launch SpamShield](https://spamshield-muskan.streamlit.app/)
