@@ -98,13 +98,29 @@ The application will open in your browser.
 
 ## 📊 Model Evaluation
 
-The model is evaluated using:
+## 📊 Model Evaluation
 
-- Accuracy
-- Precision
-- Recall
-- F1-score
-- Confusion Matrix
+The model was evaluated on a held-out test dataset containing 1,034 SMS messages.
+
+**Test Accuracy: 96.71%**
+
+### Classification Report
+
+| Class | Precision | Recall | F1-score |
+|---|---:|---:|---:|
+| Ham | 0.96 | 1.00 | 0.98 |
+| Spam | 1.00 | 0.74 | 0.85 |
+| Macro Average | 0.98 | 0.87 | 0.92 |
+| Weighted Average | 0.97 | 0.97 | 0.96 |
+
+### Confusion Matrix
+
+| Actual / Predicted | Ham | Spam |
+|---|---:|---:|
+| Ham | 903 | 0 |
+| Spam | 34 | 97 |
+
+The model correctly classified 1,000 out of 1,034 test messages. It identified 97 spam messages while missing 34 actual spam messages.
 
 ## 🎯 Project Objective
 
