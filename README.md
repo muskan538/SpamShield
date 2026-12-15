@@ -35,9 +35,13 @@ SpamShield/
 │   └── spamshield-demo.png.png
 ├── app.py
 ├── train_model.py
+├── train_optimized_model.py
+├── compare_models.py
 ├── SMSSpamCollection
 ├── spam_model.pkl
+├── spam_model_optimized.pkl
 ├── tfidf_vectorizer.pkl
+├── tfidf_vectorizer_optimized.pkl
 ├── requirements.txt
 ├── .gitignore
 └── README.md
@@ -96,31 +100,31 @@ The application will open in your browser.
 7. Saving the trained model and vectorizer
 8. SMS prediction through Streamlit
 
-## 📊 Model Evaluation
+
 
 ## 📊 Model Evaluation
 
-The model was evaluated on a held-out test dataset containing 1,034 SMS messages.
+The optimized model was evaluated on a held-out test dataset containing 1,034 SMS messages.
 
-**Test Accuracy: 96.71%**
+**Test Accuracy: 98.07%**
 
 ### Classification Report
 
 | Class | Precision | Recall | F1-score |
 |---|---:|---:|---:|
-| Ham | 0.96 | 1.00 | 0.98 |
-| Spam | 1.00 | 0.74 | 0.85 |
-| Macro Average | 0.98 | 0.87 | 0.92 |
-| Weighted Average | 0.97 | 0.97 | 0.96 |
+| Ham | 0.98 | 0.99 | 0.99 |
+| Spam | 0.96 | 0.89 | 0.92 |
+| Macro Average | 0.97 | 0.94 | 0.95 |
+| Weighted Average | 0.98 | 0.98 | 0.98 |
 
 ### Confusion Matrix
 
 | Actual / Predicted | Ham | Spam |
 |---|---:|---:|
-| Ham | 903 | 0 |
-| Spam | 34 | 97 |
+| Ham | 898 | 5 |
+| Spam | 15 | 116 |
 
-The model correctly classified 1,000 out of 1,034 test messages. It identified 97 spam messages while missing 34 actual spam messages.
+
 
 ## 🎯 Project Objective
 
