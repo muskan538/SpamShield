@@ -130,7 +130,7 @@ This project uses the SMS Spam Collection dataset from the UCI Machine Learning 
 
 Here is a preview of the SpamShield application:
 
-![SpamShield Application Screenshot](Screenshots/spamshield-demo.png)
+![SpamShield Application Screenshot](Screenshots/spamshield-demo.png.png)
 ## 🌐 Live Demo
 
 Try the application here:
