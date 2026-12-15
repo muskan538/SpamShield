@@ -31,6 +31,8 @@ It uses Natural Language Processing (NLP) and a Multinomial Naive Bayes classifi
 ```text
 SpamShield/
 │
+├── Screenshots/
+│   └── spamshield-demo.png.png
 ├── app.py
 ├── train_model.py
 ├── SMSSpamCollection
@@ -46,7 +48,7 @@ SpamShield/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/muskan538/SpamShield.git
 ```
 
 ### 2. Navigate to the project folder
@@ -125,6 +127,8 @@ This project uses the SMS Spam Collection dataset from the UCI Machine Learning 
 **License:** Creative Commons Attribution 4.0 International (CC BY 4.0).
 
 ---
+
+## 📸 Application Preview
 
 ## 📸 Application Preview
 
