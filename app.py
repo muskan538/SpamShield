@@ -12,8 +12,8 @@ st.set_page_config(
 
 # ---------------- LOAD MODEL ----------------
 
-model = joblib.load("spam_model.pkl")
-vectorizer = joblib.load("tfidf_vectorizer.pkl")
+model = joblib.load("spam_model_optimized.pkl")
+vectorizer = joblib.load("tfidf_vectorizer_optimized.pkl")
 
 # ---------------- SESSION STATE ----------------
 
