@@ -9,12 +9,12 @@ It uses Natural Language Processing (NLP) and a Multinomial Naive Bayes classifi
 
 - SMS spam and ham classification
 - Text preprocessing using TF-IDF
-- Multinomial Naive Bayes model
+- Optimized Multinomial Naive Bayes model
+- Hyperparameter tuning for improved spam detection
 - Prediction confidence display
 - Spam and ham probability scores
 - Message analysis history
 - Dark-themed Streamlit interface
-
 ## 🛠️ Technologies Used
 
 - Python
@@ -89,6 +89,7 @@ python -m streamlit run app.py
 
 The application will open in your browser.
 
+
 ## 🧠 Machine Learning Workflow
 
 1. Dataset loading and exploration
@@ -96,9 +97,10 @@ The application will open in your browser.
 3. Train-test splitting
 4. Text vectorization using TF-IDF
 5. Model training using Multinomial Naive Bayes
-6. Model evaluation
-7. Saving the trained model and vectorizer
-8. SMS prediction through Streamlit
+6. Hyperparameter tuning using different alpha values
+7. Model evaluation using accuracy, precision, recall, and F1-score
+8. Saving the optimized model and vectorizer
+9. SMS prediction through Streamlit
 
 
 
@@ -148,7 +150,6 @@ This project uses the SMS Spam Collection dataset from the UCI Machine Learning 
 
 ---
 
-## 📸 Application Preview
 
 ## 📸 Application Preview
 
